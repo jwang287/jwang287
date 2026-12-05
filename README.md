@@ -1,15 +1,26 @@
-# Hi, 
+# Hi, I'm Luke (Jinlong Wang)
 
 Indie iOS & full-stack builder focused on personal productivity apps, AI-powered web tools, and self-hosted infrastructure.
 
-## Featured Shipped Product
+---
 
-### [Lifefile (生活档案)](https://apps.apple.com/us/app/id6841293906) — iOS App Store
-A native SwiftUI personal finance & life-tracking app shipped globally across 174 App Store regions (closed-source commercial app):
-- Multi-ledger daily & themed expense tracking with budgeting and group AA bill splitting
-- Item cost-per-use analytics, habit check-ins, and countdowns
-- Backed by a custom self-hosted cloud sync backend
-- Links: [App Store](https://apps.apple.com/us/app/id6841293906) · [Product Support](https://fangcun.litsilo.top/support)
+## Featured iOS App — Lifefile (生活档案)
+
+[![Download on the App Store](https://img.shields.io/badge/App_Store-Download_Lifefile-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/id6841293906)
+
+- **App Store:** https://apps.apple.com/us/app/id6841293906 *(Available globally across 174 App Store regions)*
+- **Product Support:** https://fangcun.litsilo.top/support
+
+A native **SwiftUI** personal finance & life-tracking iOS app backed by a self-hosted cloud sync API *(closed-source commercial app)* — featuring multi-ledger budgeting, theme & group AA bill splitting, item cost-per-use analytics, habit check-ins, and countdowns.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/jwang287/jwang287/main/assets/lifefile/01-home.png" width="190" alt="Lifefile Home Dashboard" /><br /><sub><b>Home Overview</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/jwang287/jwang287/main/assets/lifefile/02-items.png" width="190" alt="Lifefile Item Cost-per-Use" /><br /><sub><b>Item Cost-per-Use</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/jwang287/jwang287/main/assets/lifefile/03-ledger.png" width="190" alt="Lifefile Budget &amp; Ledger" /><br /><sub><b>Budget &amp; Ledger</b></sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/jwang287/jwang287/main/assets/lifefile/04-aa-split.png" width="190" alt="Lifefile Group AA Split" /><br /><sub><b>Group AA Split</b></sub></td>
+  </tr>
+</table>
 
 ## Selected Public Projects
 
