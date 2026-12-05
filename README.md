@@ -1,4 +1,4 @@
-# Hi, I'm Luke (Jinlong Wang)
+# Hi, 
 
 Indie iOS & full-stack builder focused on personal productivity apps, AI-powered web tools, and self-hosted infrastructure.
 
